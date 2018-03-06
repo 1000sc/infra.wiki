@@ -12,47 +12,4 @@
 
 ### 목차
 1. [CI 시스템구축을 위한 구성요소](Components for ci system deployment)
-2. [Jenkin 개요](About Jenkins)
-3. [필수 어플리케이션 사전 설치](install requirements jenkins)
-   *  JDK 설치
-   *  Apache Tomcat 설치
-4. [Jenkins 설치](Installing jenkins)
-5. [Jenkins 환경 설정](Jenkins configuration)
-   *  Plug-in
-   *  Credentials
-   *  Git
-   *  SSH
-6. [Jenkins Agent 설치](Installing jenkins Agent)
-   *  [발생할 수 있는 오류](occur Errors Jenkins Agent)
-5. [Jenknis Job 설정](Jenkins Job setting)
-   *  [Common Lib Job](Jenkins Job setting_Common)
-   *  [Branche 방안](Branch Plan)
-6. [Nexus 설치](Installing Nexus)
-7. [Nexus 설정](Nexus configuration)
-8. [MSA Project에서 Nexus 연동 설정] (using nexus config)
 
-
-### Job 생성
-1. [dev_develop_svc_management](job_dev_develop_svc_management)
-
-2. [dev_develop_ui_management](job_dev_develop_ui_management)
-
-3. [dev_develop_svc_auth](job_dev_develop_svc_auth)
-
-*참고* 
-
-[CloudZ에 빌드확인](chkeck_job)
-
-[CloudZ 배포 확인] (check_rancher)
-
-
-### Jenkins 사용자/그룹 관리방안
-1. [Jenkins Managing Security](jenkins_managing_security)
-
-2. [Jenkins Managing Users] (jenkins_managing_users)
-
-3. [Jenkins Manage and Assign Roles] (jenkins_manage_assign_roles)
-
-
-### StartKit
-1. [Spark 프로젝트](startkit_infra_spark)
