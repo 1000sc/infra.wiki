@@ -8,7 +8,7 @@
 2.  단위테스트/통합테스트 방식   
 3.  비기능 속성(품질 속성) 관리 방식
 4.  빌드/배포 자동화 방식
-![image](/uploads/e1e6bbd0a7920514713a0c451928be2e/image.png)
+
 
 ### 목차
 1. [CI 시스템구축을 위한 구성요소](Components for ci system deployment)
