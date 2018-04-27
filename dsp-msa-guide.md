@@ -2,7 +2,7 @@
 ## Digital Security Platform 인프라 서비스 아키 설계
 ### 목차
 
-[ 개요 ] (overview)
+[개요] (overview)
 
 1. [DSP 개발 방안](DSP_Development_plan)
 
